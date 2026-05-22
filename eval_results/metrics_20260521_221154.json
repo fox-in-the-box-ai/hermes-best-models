@@ -1,0 +1,800 @@
+{
+  "google/gemini-2.5-flash": {
+    "model_id": "google/gemini-2.5-flash",
+    "model_name": "Gemini 2.5 Flash",
+    "total_tasks": 25,
+    "passed_tasks": 25,
+    "pass_rate": 100.0,
+    "avg_latency": 5.66,
+    "p50_latency": 1.575,
+    "p95_latency": 14.56,
+    "total_tokens": 25532,
+    "avg_tokens_per_task": 1021,
+    "total_cost_usd": 0.0541,
+    "avg_tool_calls": 2.14,
+    "composite_score": 80.4,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "openai/gpt-oss-120b": {
+    "model_id": "openai/gpt-oss-120b",
+    "model_name": "gpt-oss-120b",
+    "total_tasks": 25,
+    "passed_tasks": 21,
+    "pass_rate": 84.0,
+    "avg_latency": 7.732,
+    "p50_latency": 7.645,
+    "p95_latency": 15.449,
+    "total_tokens": 38338,
+    "avg_tokens_per_task": 1533,
+    "total_cost_usd": 0.0055,
+    "avg_tool_calls": 2.29,
+    "composite_score": 34.13,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 6,
+        "total": 7,
+        "pass_rate": 85.7
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 0,
+        "total": 3,
+        "pass_rate": 0.0
+      }
+    }
+  },
+  "google/gemini-3.1-flash-lite": {
+    "model_id": "google/gemini-3.1-flash-lite",
+    "model_name": "Gemini 3.1 Flash Lite",
+    "total_tasks": 25,
+    "passed_tasks": 25,
+    "pass_rate": 100.0,
+    "avg_latency": 3.62,
+    "p50_latency": 3.161,
+    "p95_latency": 5.291,
+    "total_tokens": 17557,
+    "avg_tokens_per_task": 702,
+    "total_cost_usd": 0.0188,
+    "avg_tool_calls": 2.57,
+    "composite_score": 84.8,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "google/gemini-3-flash-preview": {
+    "model_id": "google/gemini-3-flash-preview",
+    "model_name": "Gemini 3 Flash Preview",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 4.179,
+    "p50_latency": 4.325,
+    "p95_latency": 6.996,
+    "total_tokens": 17046,
+    "avg_tokens_per_task": 681,
+    "total_cost_usd": 0.0348,
+    "avg_tool_calls": 2.71,
+    "composite_score": 64.63,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 1,
+        "total": 3,
+        "pass_rate": 33.3
+      }
+    }
+  },
+  "deepseek/deepseek-v4-flash": {
+    "model_id": "deepseek/deepseek-v4-flash",
+    "model_name": "DeepSeek V4 Flash",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 24.391,
+    "p50_latency": 14.046,
+    "p95_latency": 104.627,
+    "total_tokens": 33205,
+    "avg_tokens_per_task": 1328,
+    "total_cost_usd": 0.0057,
+    "avg_tool_calls": 3,
+    "composite_score": 45.12,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 1,
+        "total": 3,
+        "pass_rate": 33.3
+      }
+    }
+  },
+  "google/gemini-2.5-flash-lite": {
+    "model_id": "google/gemini-2.5-flash-lite",
+    "model_name": "Gemini 2.5 Flash Lite",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 4.332,
+    "p50_latency": 3.371,
+    "p95_latency": 12.523,
+    "total_tokens": 26166,
+    "avg_tokens_per_task": 1046,
+    "total_cost_usd": 0.0092,
+    "avg_tool_calls": 1.86,
+    "composite_score": 61.04,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 6,
+        "total": 7,
+        "pass_rate": 85.7
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "openai/gpt-5.5": {
+    "model_id": "openai/gpt-5.5",
+    "model_name": "GPT-5.5",
+    "total_tasks": 25,
+    "passed_tasks": 22,
+    "pass_rate": 88.0,
+    "avg_latency": 12.252,
+    "p50_latency": 12.31,
+    "p95_latency": 29.105,
+    "total_tokens": 23469,
+    "avg_tokens_per_task": 938,
+    "total_cost_usd": 0.4827,
+    "avg_tool_calls": 2.57,
+    "composite_score": 46.85,
+    "by_category": {
+      "simple_qa": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 1,
+        "total": 3,
+        "pass_rate": 33.3
+      }
+    }
+  },
+  "moonshotai/kimi-k2.6": {
+    "model_id": "moonshotai/kimi-k2.6",
+    "model_name": "Kimi K2.6",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 24.157,
+    "p50_latency": 7.915,
+    "p95_latency": 96.154,
+    "total_tokens": 38508,
+    "avg_tokens_per_task": 1540,
+    "total_cost_usd": 0.1083,
+    "avg_tool_calls": 2.71,
+    "composite_score": 43.25,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "anthropic/claude-sonnet-4.6": {
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "model_name": "Claude Sonnet 4.6",
+    "total_tasks": 25,
+    "passed_tasks": 24,
+    "pass_rate": 96.0,
+    "avg_latency": 14.37,
+    "p50_latency": 8.243,
+    "p95_latency": 32.586,
+    "total_tokens": 38920,
+    "avg_tokens_per_task": 1556,
+    "total_cost_usd": 0.3405,
+    "avg_tool_calls": 2.43,
+    "composite_score": 59.54,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "anthropic/claude-opus-4.6": {
+    "model_id": "anthropic/claude-opus-4.6",
+    "model_name": "Claude Opus 4.6",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 13.755,
+    "p50_latency": 9.58,
+    "p95_latency": 34.681,
+    "total_tokens": 36334,
+    "avg_tokens_per_task": 1453,
+    "total_cost_usd": 0.5087,
+    "avg_tool_calls": 2.43,
+    "composite_score": 50.93,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 3,
+        "total": 5,
+        "pass_rate": 60.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "z-ai/glm-5.1": {
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "GLM 5.1",
+    "total_tasks": 25,
+    "passed_tasks": 24,
+    "pass_rate": 96.0,
+    "avg_latency": 28.411,
+    "p50_latency": 13.206,
+    "p95_latency": 74.0,
+    "total_tokens": 42763,
+    "avg_tokens_per_task": 1710,
+    "total_cost_usd": 0.108,
+    "avg_tool_calls": 2.71,
+    "composite_score": 48.81,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "google/gemini-3.1-pro-preview": {
+    "model_id": "google/gemini-3.1-pro-preview",
+    "model_name": "Gemini 3.1 Pro Preview",
+    "total_tasks": 25,
+    "passed_tasks": 22,
+    "pass_rate": 88.0,
+    "avg_latency": 15.749,
+    "p50_latency": 14.617,
+    "p95_latency": 28.688,
+    "total_tokens": 39603,
+    "avg_tokens_per_task": 1584,
+    "total_cost_usd": 0.3994,
+    "avg_tool_calls": 2.43,
+    "composite_score": 38.36,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 0,
+        "total": 3,
+        "pass_rate": 0.0
+      }
+    }
+  },
+  "deepseek/deepseek-v3.2": {
+    "model_id": "deepseek/deepseek-v3.2",
+    "model_name": "DeepSeek V3.2",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 14.912,
+    "p50_latency": 10.78,
+    "p95_latency": 41.402,
+    "total_tokens": 26083,
+    "avg_tokens_per_task": 1043,
+    "total_cost_usd": 0.008,
+    "avg_tool_calls": 2.29,
+    "composite_score": 54.09,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 6,
+        "total": 7,
+        "pass_rate": 85.7
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "minimax/minimax-m2.7": {
+    "model_id": "minimax/minimax-m2.7",
+    "model_name": "MiniMax M2.7",
+    "total_tasks": 25,
+    "passed_tasks": 23,
+    "pass_rate": 92.0,
+    "avg_latency": 33.973,
+    "p50_latency": 17.981,
+    "p95_latency": 116.629,
+    "total_tokens": 42757,
+    "avg_tokens_per_task": 1710,
+    "total_cost_usd": 0.0386,
+    "avg_tool_calls": 2.57,
+    "composite_score": 35.15,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "tencent/hy3-preview": {
+    "model_id": "tencent/hy3-preview",
+    "model_name": "Tencent Hy3 Preview",
+    "total_tasks": 25,
+    "passed_tasks": 22,
+    "pass_rate": 88.0,
+    "avg_latency": 23.052,
+    "p50_latency": 15.102,
+    "p95_latency": 43.346,
+    "total_tokens": 56206,
+    "avg_tokens_per_task": 2248,
+    "total_cost_usd": 0.0112,
+    "avg_tool_calls": 3,
+    "composite_score": 27.2,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 2,
+        "total": 5,
+        "pass_rate": 40.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "anthropic/claude-opus-4.7": {
+    "model_id": "anthropic/claude-opus-4.7",
+    "model_name": "Claude Opus 4.7",
+    "total_tasks": 25,
+    "passed_tasks": 22,
+    "pass_rate": 88.0,
+    "avg_latency": 13.207,
+    "p50_latency": 12.779,
+    "p95_latency": 22.96,
+    "total_tokens": 40554,
+    "avg_tokens_per_task": 1622,
+    "total_cost_usd": 0.518,
+    "avg_tool_calls": 2,
+    "composite_score": 39.67,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 3,
+        "total": 5,
+        "pass_rate": 60.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "stepfun/step-3.5-flash": {
+    "model_id": "stepfun/step-3.5-flash",
+    "model_name": "Step 3.5 Flash",
+    "total_tasks": 25,
+    "passed_tasks": 22,
+    "pass_rate": 88.0,
+    "avg_latency": 22.177,
+    "p50_latency": 12.072,
+    "p95_latency": 71.424,
+    "total_tokens": 45219,
+    "avg_tokens_per_task": 1808,
+    "total_cost_usd": 0.0108,
+    "avg_tool_calls": 2.57,
+    "composite_score": 31.98,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 3,
+        "total": 5,
+        "pass_rate": 60.0
+      },
+      "reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  },
+  "deepseek/deepseek-v4-pro": {
+    "model_id": "deepseek/deepseek-v4-pro",
+    "model_name": "DeepSeek V4 Pro",
+    "total_tasks": 25,
+    "passed_tasks": 24,
+    "pass_rate": 96.0,
+    "avg_latency": 29.444,
+    "p50_latency": 18.215,
+    "p95_latency": 80.702,
+    "total_tokens": 37065,
+    "avg_tokens_per_task": 1482,
+    "total_cost_usd": 0.0256,
+    "avg_tool_calls": 3,
+    "composite_score": 50.32,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 7,
+        "total": 7,
+        "pass_rate": 100.0
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 4,
+        "total": 5,
+        "pass_rate": 80.0
+      },
+      "failure_mode": {
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 100.0
+      }
+    }
+  },
+  "nvidia/nemotron-3-super-120b-a12b": {
+    "model_id": "nvidia/nemotron-3-super-120b-a12b",
+    "model_name": "Nemotron 3 Super 120B",
+    "total_tasks": 25,
+    "passed_tasks": 20,
+    "pass_rate": 80.0,
+    "avg_latency": 24.235,
+    "p50_latency": 11.679,
+    "p95_latency": 87.43,
+    "total_tokens": 25542,
+    "avg_tokens_per_task": 1021,
+    "total_cost_usd": 0.0099,
+    "avg_tool_calls": 2,
+    "composite_score": 18.16,
+    "by_category": {
+      "simple_qa": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "multi_step_tool": {
+        "passed": 5,
+        "total": 7,
+        "pass_rate": 71.4
+      },
+      "delegation_reasoning": {
+        "passed": 5,
+        "total": 5,
+        "pass_rate": 100.0
+      },
+      "reasoning": {
+        "passed": 3,
+        "total": 5,
+        "pass_rate": 60.0
+      },
+      "failure_mode": {
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 66.7
+      }
+    }
+  }
+}

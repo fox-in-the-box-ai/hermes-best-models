@@ -1,0 +1,76 @@
+openrouter:
+  api_key: "your-openrouter-api-key-here"
+  base_url: "https://openrouter.ai/api/v1"
+
+# Models to evaluate — May 2026 releases, confirmed on OpenRouter
+models:
+  - id: "moonshotai/kimi-k2.6"
+    name: "Kimi K2.6"
+    notes: "Current #1 open weights globally, 1T/32B MoE, agentic"
+    input_price_per_million: 1.0
+    output_price_per_million: 3.0
+
+  - id: "deepseek/deepseek-v4-pro"
+    name: "DeepSeek V4 Pro"
+    notes: "Released Apr 24 2026, 1.6T/49B MoE, SWE-bench 80.6%"
+    input_price_per_million: 0.50
+    output_price_per_million: 3.48
+
+  - id: "z-ai/glm-5.1"
+    name: "GLM-5.1"
+    notes: "MIT license, beats GPT-5.4 on SWE-bench Pro, 200K context"
+    input_price_per_million: 0.50
+    output_price_per_million: 1.50
+
+  - id: "qwen/qwen3.5-plus-20260420"
+    name: "Qwen3.5 Plus"
+    notes: "397B/17B MoE, Apache 2.0, strong agentic + tool use"
+    input_price_per_million: 0.30
+    output_price_per_million: 1.20
+
+  - id: "meta-llama/llama-4-maverick"
+    name: "Llama 4 Maverick"
+    notes: "Meta, 1M context, multimodal, industry baseline"
+    input_price_per_million: 0.20
+    output_price_per_million: 0.60
+
+  - id: "anthropic/claude-haiku-4.5"
+    name: "Claude Haiku 4.5"
+    notes: "Closed-source reference point — fast, cheap, strong tool-calling"
+    input_price_per_million: 1.00
+    output_price_per_million: 5.00
+
+  - id: "anthropic/claude-sonnet-4-5"
+    name: "Claude Sonnet 4.5"
+    notes: "Mid-tier closed-source reference — strong reasoning and tool-calling"
+    input_price_per_million: 3.00
+    output_price_per_million: 15.00
+
+# Optional extras (uncomment to add):
+#  - id: "google/gemma-4-31b-it"
+#    name: "Gemma 4 31B"
+#    notes: "Apache 2.0, coding ELO 2150"
+#    input_price_per_million: 0.10
+#    output_price_per_million: 0.30
+#
+#  - id: "qwen/qwen3.6-35b-a3b"
+#    name: "Qwen3.6 35B"
+#    notes: "Single-GPU option, Apache 2.0"
+#    input_price_per_million: 0.20
+#    output_price_per_million: 0.60
+
+evaluation:
+  timeout_seconds: 120
+  max_retries: 3
+  rate_limit_delay: 1.2   # seconds between API calls (OpenRouter: no hard limit but be polite)
+
+scoring:
+  # Weights must sum to 1.0
+  # All three are normalized RELATIVE to models in this run (not absolute thresholds)
+  pass_rate_weight:   0.50   # accuracy is the primary signal
+  latency_weight:     0.25   # faster = better UX
+  efficiency_weight:  0.25   # fewer tokens = cheaper to run
+
+logging:
+  output_dir: "eval_results"
+  verbose: true
